@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Nova Studio</title>
+  <meta name="description" content="The story, values and people behind Nova Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="logo">Nova<span>Studio</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle dark theme" aria-pressed="false">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container" data-reveal>
+        <span class="eyebrow">About us</span>
+        <h1>Small team, senior work</h1>
+        <p>We stayed deliberately small so the people who sell the work are the people who make it.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div data-reveal>
+          <h2>Our story</h2>
+          <p>Nova Studio started in 2016 as two designers in a shared Amsterdam workspace, taking on brand projects for local businesses. Word travelled, and the studio grew — but never past the point where a founder stops reviewing every deliverable.</p>
+          <p>Today we're 26 designers, engineers and strategists. We still take on a limited number of projects each year so every client gets senior attention from day one.</p>
+        </div>
+        <div class="split-art grad-4" data-reveal aria-hidden="true"><span>Amsterdam · Est. 2016</span></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Values</span>
+          <h2>How we operate</h2>
+        </div>
+        <div class="grid cards-4">
+          <article class="card" data-reveal><h3>Honest scope</h3><p>If something will take three weeks, we say three weeks. Written estimates, no surprise invoices.</p></article>
+          <article class="card" data-reveal><h3>Craft first</h3><p>Details compound. We sweat kerning, load times and empty states because users feel them.</p></article>
+          <article class="card" data-reveal><h3>Accessible by default</h3><p>Contrast, keyboard support and clear language are requirements, not upgrades.</p></article>
+          <article class="card" data-reveal><h3>Long relationships</h3><p>Most of our clients have been with us for three years or more. We build for the second year, not just the launch.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Milestones</span>
+          <h2>Nine years in four moments</h2>
+        </div>
+        <ol class="timeline">
+          <li data-reveal><span class="tl-year">2016</span><div><h3>Founded</h3><p>Two designers, one shared desk, a first brand project for a neighbourhood bakery.</p></div></li>
+          <li data-reveal><span class="tl-year">2018</span><div><h3>First award</h3><p>Our rebrand of Terra Coffee wins a national packaging design award.</p></div></li>
+          <li data-reveal><span class="tl-year">2022</span><div><h3>Team of 20</h3><p>We open our own studio space and add engineering to the in-house team.</p></div></li>
+          <li data-reveal><span class="tl-year">2026</span><div><h3>Today</h3><p>26 specialists, clients in six countries, and a waitlist we're proud of.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">The team</span>
+          <h2>People you'll actually work with</h2>
+          <p>Six of the twenty-six faces you'll meet most often.</p>
+        </div>
+        <div class="grid cards-3 team-grid">
+          <article class="card" data-reveal><span class="avatar av-1">EB</span><h3>Elena Brandt</h3><p class="role">Creative Director</p></article>
+          <article class="card" data-reveal><span class="avatar av-2">RS</span><h3>Rafael Souza</h3><p class="role">Lead Engineer</p></article>
+          <article class="card" data-reveal><span class="avatar av-3">AW</span><h3>Aisha Wali</h3><p class="role">Head of Product Design</p></article>
+          <article class="card" data-reveal><span class="avatar av-4">TM</span><h3>Tomás Mora</h3><p class="role">Brand Designer</p></article>
+          <article class="card" data-reveal><span class="avatar av-5">NC</span><h3>Nina Chen</h3><p class="role">UX Researcher</p></article>
+          <article class="card" data-reveal><span class="avatar av-6">DV</span><h3>Daan Visser</h3><p class="role">Motion Designer</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta" data-reveal>
+          <h2>Want to work with us?</h2>
+          <p>See what we offer or just say hello — we answer every message.</p>
+          <div class="hero-actions center">
+            <a class="btn btn-light" href="services.html">Our services</a>
+            <a class="btn btn-outline-light" href="contact.html">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">Nova<span>Studio</span></a>
+        <p class="footer-blurb">A compact, senior design team building brands, websites and products since 2016.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>Studio</h3>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="work.html">Work</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+      <nav aria-label="Services links">
+        <h3>Services</h3>
+        <ul><li><a href="services.html">Brand identity</a></li><li><a href="services.html">Web design &amp; build</a></li><li><a href="services.html">Product &amp; UX</a></li><li><a href="services.html">Care &amp; support</a></li></ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:hello@novastudio.example">hello@novastudio.example</a></li>
+          <li><a href="tel:+31201234567">+31 20 123 4567</a></li>
+          <li>Herengracht 12, Amsterdam</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base"><p>© <span id="year">2026</span> Nova Studio — all rights reserved.</p></div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

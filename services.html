@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Nova Studio</title>
+  <meta name="description" content="Brand identity, web design and development, product UX, motion and ongoing care." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="logo">Nova<span>Studio</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle dark theme" aria-pressed="false">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container" data-reveal>
+        <span class="eyebrow">Services</span>
+        <h1>What we can build for you</h1>
+        <p>Four core services, one team, clear pricing. Every engagement starts with a free scoping call.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="service-block" data-reveal>
+          <div>
+            <span class="tag">01</span>
+            <h2>Brand identity</h2>
+            <p>A complete identity system: strategy, naming support, logo suite, colour, type, voice and a guideline document your whole company can use.</p>
+            <ul class="service-list">
+              <li>Brand strategy workshop</li>
+              <li>Logo suite &amp; visual system</li>
+              <li>Brand guidelines (PDF + web)</li>
+              <li>Social &amp; stationery templates</li>
+            </ul>
+          </div>
+          <div class="split-art grad-1" aria-hidden="true"><span>4–6 weeks</span></div>
+        </div>
+
+        <div class="service-block reverse" data-reveal>
+          <div>
+            <span class="tag">02</span>
+            <h2>Web design &amp; build</h2>
+            <p>Marketing sites and web apps designed and coded by the same people. Fast, accessible, responsive and easy for your team to update.</p>
+            <ul class="service-list">
+              <li>UX flows &amp; wireframes</li>
+              <li>Responsive visual design</li>
+              <li>Front-end build (modern HTML/CSS/JS)</li>
+              <li>CMS setup &amp; training</li>
+            </ul>
+          </div>
+          <div class="split-art grad-2" aria-hidden="true"><span>6–10 weeks</span></div>
+        </div>
+
+        <div class="service-block" data-reveal>
+          <div>
+            <span class="tag">03</span>
+            <h2>Product &amp; UX</h2>
+            <p>Research-driven interface design for software products — from first prototype to a full design system your engineers can rely on.</p>
+            <ul class="service-list">
+              <li>User research &amp; testing</li>
+              <li>Flows, wireframes, prototypes</li>
+              <li>Full UI design &amp; design system</li>
+              <li>Developer hand-off &amp; support</li>
+            </ul>
+          </div>
+          <div class="split-art grad-3" aria-hidden="true"><span>Ongoing</span></div>
+        </div>
+
+        <div class="service-block reverse" data-reveal>
+          <div>
+            <span class="tag">04</span>
+            <h2>Care &amp; support</h2>
+            <p>After launch we stay: monitoring, improvements, new pages and a direct line to the people who built your site.</p>
+            <ul class="service-list">
+              <li>Monthly improvement sprints</li>
+              <li>Uptime &amp; performance monitoring</li>
+              <li>Content updates on request</li>
+              <li>Priority support channel</li>
+            </ul>
+          </div>
+          <div class="split-art grad-5" aria-hidden="true"><span>From €450/mo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Pricing</span>
+          <h2>Simple starting points</h2>
+          <p>Indicative pricing so you can plan — every project gets a fixed written quote after scoping. (Demo figures.)</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="card price-card" data-reveal>
+            <h3>Landing page</h3>
+            <p class="price">from €3,900</p>
+            <ul><li>1–3 sections per page</li><li>Copy polish &amp; responsive build</li><li>2-week delivery</li></ul>
+            <a class="btn btn-ghost" href="contact.html">Enquire</a>
+          </article>
+          <article class="card price-card featured" data-reveal>
+            <span class="tag">Most popular</span>
+            <h3>Full website</h3>
+            <p class="price">from €9,500</p>
+            <ul><li>Up to 10 pages + CMS</li><li>Custom design system</li><li>SEO &amp; analytics setup</li><li>30 days post-launch care</li></ul>
+            <a class="btn" href="contact.html">Enquire</a>
+          </article>
+          <article class="card price-card" data-reveal>
+            <h3>Product retainer</h3>
+            <p class="price">from €6,500/mo</p>
+            <ul><li>Dedicated senior designer</li><li>Weekly demos &amp; shipping</li><li>Design system upkeep</li><li>Pause anytime</li></ul>
+            <a class="btn btn-ghost" href="contact.html">Enquire</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta" data-reveal>
+          <h2>Not sure what you need?</h2>
+          <p>Book a free 30-minute scoping call and we'll help you shape the project — no obligation.</p>
+          <a class="btn btn-light" href="contact.html">Book a call</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">Nova<span>Studio</span></a>
+        <p class="footer-blurb">A compact, senior design team building brands, websites and products since 2016.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>Studio</h3>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="work.html">Work</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+      <nav aria-label="Services links">
+        <h3>Services</h3>
+        <ul><li><a href="services.html">Brand identity</a></li><li><a href="services.html">Web design &amp; build</a></li><li><a href="services.html">Product &amp; UX</a></li><li><a href="services.html">Care &amp; support</a></li></ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:hello@novastudio.example">hello@novastudio.example</a></li>
+          <li><a href="tel:+31201234567">+31 20 123 4567</a></li>
+          <li>Herengracht 12, Amsterdam</li>
+        </ul>
+      </div>
+    </div>
+    </div>
+    <div class="container footer-base"><p>© <span id="year">2026</span> Nova Studio — all rights reserved.</p></div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
